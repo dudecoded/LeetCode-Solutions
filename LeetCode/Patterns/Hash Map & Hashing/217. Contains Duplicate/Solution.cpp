@@ -1,17 +1,16 @@
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
-      
-      unordered_map<int,int>m;
-      for(int i=0;i<nums.size();i++){
-        m[nums[i]]++;
-      }
-
-      for(auto it:m){
-        if(it.second>1){
+        std::unordered_map<int, int> frequency;
+        int x;
+    for (int x : nums) {
+        frequency[x]++;
+    }
+    for (auto const& [number, count] : frequency) {
+        if (count >1) {
             return true;
         }
-      }
-      return false;
+        }
+        return false;
     }
 };
