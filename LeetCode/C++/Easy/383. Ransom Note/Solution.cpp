@@ -11,13 +11,14 @@ public:
         }
 
         for(auto it:m){
-          if(n.find(it.first)!=n.end()){
-            if(it.second<=n.find(it.first)->second){
-                return true;
-            }
+          if(n.find(it.first)==n.end()){
+            return false;}
+            if(it.second>n.find(it.first)->second){
+                return false;
+            
           }
           
         }
-    return false;
+    return true;
     }
 };
