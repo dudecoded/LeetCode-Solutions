@@ -25,7 +25,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Search a 2D Matrix](./C++/Medium/74. Search a 2D Matrix/)
 - [x] [Pow(x, n)](./C++/Medium/50. Powx n/)
 - [x] [Majority Element](./C++/Easy/169. Majority Element/)
-- [x] [Majority Element II](./C++/Medium/Majority Element II/)
+- [x] [Majority Element II](./C++/Medium/229. Majority Element II/)
 - [ ] Unique Paths
 - [x] [Two Sum](./Python/Easy/1. Two Sum/)
 - [ ] 4Sum
