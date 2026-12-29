@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 20 / 238 (8.4%)
+- **Completed:** 21 / 238 (8.8%)
 
 ---
 
@@ -11,7 +11,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  2.1: DIGIT BASICS & NUMBER FORMA
 - [x] [Subtract the Product and Sum of Digits of an Integer](./C++/Easy/1406. Subtract the Product and Sum of Digits of an Integer/)
-- [ ] Count the Digits That Divide a Number
+- [x] [Count the Digits That Divide a Number](./C++/Easy/2608. Count the Digits That Divide a Number/)
 - [ ] Reverse Integer
 - [ ] Palindrome Number
 - [ ] Add Digits
